@@ -53,6 +53,8 @@ Two ROBOTIS sets are bought directly from ROBOTIS and are not in the shop list:
 
 ## Bill of Material
 
+[Bill of Material (web page)](https://toolknox.github.io/hawkridge-koch-v1-1-low-cost-robot-arm/bill-of-material.html): open in the browser and click straight through to each part.
+
 [Bill of Material (PDF)](docs/Koch%20v1.1%20Robot%20Arm%20Pair%20-%20Bill%20of%20Material.pdf): every part to buy, with shop links.
 
 ## Documentation download
